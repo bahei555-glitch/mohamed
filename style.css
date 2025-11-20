@@ -1,0 +1,67 @@
+header {
+  background: var(--dark);
+  padding: 10px 5px; /* حشوة مناسبة للجوال */
+  display: flex;
+  flex-direction: column; /* عناوين أعلى، القائمة أسفل */
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%; /* تأكد أن العرض 100% */
+  overflow: hidden; /* يمنع التمدد خارج الشاشة */
+}
+
+header h1 {
+  font-size: 24px;
+  margin: 0;
+  text-align: center;
+}
+
+/* القائمة العلوية */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;
+  flex-wrap: wrap; /* تسمح بالانتقال لسطر جديد */
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  max-width: 100%;
+}
+
+nav ul li {
+  flex: 1 1 auto; /* يتيح للروابط التمدد بشكل متساوي حسب المساحة */
+  text-align: center;
+}
+
+nav ul li a {
+  display: block;
+  text-decoration: none;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+nav ul li a:hover {
+  background: var(--gold);
+  color: var(--dark);
+}
+
+/* تحسين الجوال */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav ul li a {
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+
+  nav ul {
+    gap: 3px;
+  }
+}

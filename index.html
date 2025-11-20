@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرئيسية - صالون لمسة إبداعية</title>
+
+<style>
+:root {
+  --gold: #d4af37;
+  --dark: #2a1e17;
+  --darker: #1b130e;
+  --card-bg: #3a2b22;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+  direction: rtl;
+  background: var(--darker);
+  color: var(--gold);
+}
+
+header {
+  background: var(--dark);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid var(--gold);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: var(--gold);
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  color: var(--gold);
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  background: var(--gold);
+  color: var(--dark);
+}
+
+main {
+  padding: 25px;
+  text-align: center;
+}
+
+.hero {
+  background: url('https://i.ibb.co/JCpn7bJ/barber-cover.jpg') center/cover;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 2px solid var(--gold);
+}
+
+.hero h2 {
+  background: rgba(0,0,0,0.6);
+  padding: 12px 24px;
+  border-radius: 8px;
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.section {
+  margin-top: 40px;
+}
+
+.btn {
+  background: var(--gold);
+  color: var(--dark);
+  padding: 10px 20px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #e6c45d;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid var(--gold);
+  margin-top: 20px;
+  color: var(--gold);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>صالون لمسة إبداعية</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="about.html">من نحن</a></li>
+      <li><a href="services.html">خدماتنا</a></li>
+      <li><a href="gallery.html">معرض الصور</a></li>
+      <li><a href="barbers.html">الحلاقين</a></li>
+      <li><a href="booking.html">الحجز</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>أهلاً بك في صالون لمسة إبداعية</h2>
+</div>
+
+<main>
+  <section class="section">
+    <h2>أهلاً بك</h2>
+    <p>نقدم لك أفضل خدمات العناية الرجالية بخبرة عالية واهتمام بالتفاصيل.</p>
+    <a href="booking.html" class="btn">احجز الآن</a>
+  </section>
+</main>
+
+<footer>
+  © 2025 صالون لمسة إبداعية
+</footer>
+
+</body>
+</html>
